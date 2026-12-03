@@ -271,8 +271,8 @@ export const about: About = {
       yearsEn: "Jul 2025",
       roleRu: "Графический дизайнер",
       roleEn: "Graphic designer",
-      placeRu: "ДаШар!",
-      placeEn: "DaShar!",
+      placeRu: "Да!Шар",
+      placeEn: "Da!Shar",
       typeRu: "проект",
       typeEn: "project",
 noteRu:
